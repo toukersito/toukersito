@@ -21,6 +21,16 @@ Este espacio está dedicado a documentar mi aprendizaje, compartir proyectos y r
 
 **Cisco Networking Academy**
 
+[![Introduction to Cybersecurity](introduction-to-cybersecurity.png)](https://www.credly.com/badges/9f3abbcc-5d0b-4c3b-8b25-ccf2c19b0b4e/public_url)
+
+**Introduction to Cybersecurity**
+
+Formación en fundamentos de ciberseguridad, amenazas digitales, protección de la información y buenas prácticas de seguridad.
+
+Fecha de emisión: 10 de diciembre de 2026.
+
+[Ver credencial verificada en Credly](https://www.credly.com/badges/9f3abbcc-5d0b-4c3b-8b25-ccf2c19b0b4e/public_url)
+
 ## Proyectos y aprendizaje
 
 Utilizo GitHub como espacio para documentar proyectos, ejercicios técnicos, prácticas y conocimientos adquiridos durante mi formación.
