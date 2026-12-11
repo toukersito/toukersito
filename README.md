@@ -1,5 +1,20 @@
 ![TOUKERSITO - Cybersecurity](./toukersito_banner_minimalista.png)
 
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/toukersito/toukersito/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/toukersito/toukersito/output/github-snake.svg" />
+    <img alt="GitHub contribution snake"
+      src="https://raw.githubusercontent.com/toukersito/toukersito/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
 Enfocando mi desarrollo profesional al campo de la ciberseguridad, con un interés constante en la seguridad informática, la protección de la información y los sistemas tecnológicos.
 
 Mantengo un proceso continuo de formación y adquisición de conocimientos, fortaleciendo mis capacidades técnicas en redes, sistemas operativos y seguridad de la información.
@@ -38,16 +53,3 @@ Fortalecer continuamente mis conocimientos y habilidades en ciberseguridad, prof
 ---
 
 Cybersecurity | Information Security
-
----
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/toukersito/toukersito/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/toukersito/toukersito/output/github-snake.svg" />
-    <img alt="GitHub contribution snake"
-      src="https://raw.githubusercontent.com/toukersito/toukersito/output/github-snake.svg" />
-  </picture>
-</p>
