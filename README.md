@@ -21,7 +21,9 @@ Este espacio está dedicado a documentar mi aprendizaje, compartir proyectos y r
 
 **Cisco Networking Academy**
 
-[![Introduction to Cybersecurity](introduction-to-cybersecurity.png)](https://www.credly.com/badges/9f3abbcc-5d0b-4c3b-8b25-ccf2c19b0b4e/public_url)
+<a href="https://www.credly.com/badges/9f3abbcc-5d0b-4c3b-8b25-ccf2c19b0b4e/public_url">
+  <img src="introduction-to-cybersecurity.png" width="120" alt="Cisco Introduction to Cybersecurity">
+</a>
 
 **Introduction to Cybersecurity**
 
