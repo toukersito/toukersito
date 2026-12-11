@@ -41,8 +41,6 @@ Cybersecurity | Information Security
 
 ---
 
-## Actividad de GitHub
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
