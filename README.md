@@ -38,3 +38,18 @@ Fortalecer continuamente mis conocimientos y habilidades en ciberseguridad, prof
 ---
 
 Cybersecurity | Information Security
+
+---
+
+## Actividad de GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/toukersito/toukersito/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/toukersito/toukersito/output/github-snake.svg" />
+    <img alt="GitHub contribution snake"
+      src="https://raw.githubusercontent.com/toukersito/toukersito/output/github-snake.svg" />
+  </picture>
+</p>
