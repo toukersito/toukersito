@@ -1,5 +1,4 @@
-# Jhonny Murcia
-
+![TOUKERSITO - Cybersecurity](./toukersito_banner_minimalista.png)
 ### Cybersecurity | Information Security
 
 Enfocando mi desarrollo profesional al campo de la ciberseguridad, con un interés constante en la seguridad informática, la protección de la información y los sistemas tecnológicos.
