@@ -16,7 +16,7 @@ Este espacio está dedicado a documentar mi aprendizaje, compartir proyectos y r
 - Redes y protocolos de comunicación.
 - Administración de sistemas Linux.
 - Identificación y análisis de vulnerabilidades.
-- Seguridad defensiva.
+- Seguridad defensiva y ofensiva.
 - Protección de datos y privacidad.
 
 ## Formación y certificaciones
